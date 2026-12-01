@@ -1,0 +1,7 @@
+Enter password: mysqldump: Got error: 1045: Access denied for user 'root'@'localhost' (using password: NO) when trying to connect
+Enter password: mysqldump: Got error: 1045: Access denied for user 'root'@'localhost' (using password: NO) when trying to connect
+Enter password: mysqldump: Got error: 1045: Access denied for user 'root'@'localhost' (using password: NO) when trying to connect
+2026-12-01T18:15:01+00:00 [INFO] cleanup completed; backup=/home/student/pm07_v12_work/backups/pm07_v12_before_cleanup_20261201_181501.sql
+2026-12-01T18:20:01+00:00 [INFO] cleanup completed; backup=/home/student/pm07_v12_work/backups/pm07_v12_before_cleanup_20261201_182001.sql
+2026-12-01T18:25:01+00:00 [INFO] cleanup completed; backup=/home/student/pm07_v12_work/backups/pm07_v12_before_cleanup_20261201_182501.sql
+2026-12-01T18:30:01+00:00 [INFO] cleanup completed; backup=/home/student/pm07_v12_work/backups/pm07_v12_before_cleanup_20261201_183001.sql
